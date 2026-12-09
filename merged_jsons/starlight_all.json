@@ -12,7 +12,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -27,7 +27,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -42,7 +42,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -54,7 +54,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -66,7 +66,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -80,7 +80,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -93,7 +93,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -104,7 +104,7 @@
                 "authors": [
                     "ST"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -116,7 +116,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -131,7 +131,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.18.50",
+                "version": "2026.12.09.19.02",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             }
@@ -140,7 +140,7 @@
             "HTR": "Hunter's Tricks"
         },
         "dateAdded": 0,
-        "dateLastModified": 1796842213.095836
+        "dateLastModified": 1796842944.9033134
     },
     "class": [
         {
@@ -6852,7 +6852,8 @@
                 "HTR"
             ],
             "entries": [
-                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM."
+                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM.",
+                "You lose these benefits and any associated proficiencies if you replace this Trick with another."
             ]
         },
         {

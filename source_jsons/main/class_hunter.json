@@ -3876,7 +3876,8 @@
                 "HTR"
             ],
             "entries": [
-                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM."
+                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM.",
+                "You lose these benefits and any associated proficiencies if you replace this Trick with another."
             ]
         },
         {
