@@ -12,7 +12,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -27,7 +27,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -42,7 +42,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -54,7 +54,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -66,7 +66,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -80,7 +80,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -93,7 +93,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -104,7 +104,7 @@
                 "authors": [
                     "ST"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -116,7 +116,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -131,7 +131,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             }
@@ -140,7 +140,7 @@
             "HTR": "Hunter's Tricks"
         },
         "dateAdded": 0,
-        "dateLastModified": 1792787608.824347
+        "dateLastModified": 1796842213.095836
     },
     "class": [
         {
@@ -6636,6 +6636,16 @@
             ]
         },
         {
+            "name": "Do It Yourself",
+            "source": "Starlight",
+            "featureType": [
+                "HTR"
+            ],
+            "entries": [
+                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM."
+            ]
+        },
+        {
             "name": "Feint",
             "source": "Starlight",
             "featureType": [
@@ -6644,9 +6654,6 @@
             "entries": [
                 "You can spend a {@variantrule Bonus Action} to feint a creature within 5 feet of you. Your next attack against the target before the start of your next turn has {@variantrule Advantage}."
             ],
-            "consumes": {
-                "name": "Instinct"
-            },
             "foundryActivities": [
                 {
                     "name": "Feint",
@@ -6656,7 +6663,7 @@
                         "amount": 1
                     },
                     "description": {
-                        "chatFlavor": "Gain advantage on your next attack."
+                        "chatFlavor": "Gain Advantage on your next attack."
                     }
                 }
             ]
@@ -13962,7 +13969,7 @@
             ]
         },
         {
-            "name": "Curious",
+            "name": "Curious Spellshard",
             "source": "SCE",
             "rarity": "uncommon",
             "wondrous": true,
@@ -15443,7 +15450,7 @@
             ],
             "entries": [
                 "A 20-foot radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centred on a point you choose within range undergoes a rapid chill. All creatures within the area must make a Constitution saving throw or take {@damage 4d6} Cold damage and become {@variantrule Slowed|Starlight}. On a successful saving throw, a creature takes half as much damage and is not {@variantrule Slowed|Starlight}.",
-                "At the start of your next turn, the cold intensifies, and all creatures within the area must make a Constitution saving throw or take {@damage 4d6}} Cold damage and become {@variantrule Halted|Starlight}. On a successful saving throw, a creature takes half as much damage and is {@variantrule Slowed|Starlight} instead."
+                "At the start of your next turn, the cold intensifies, and all creatures within the area must make a Constitution saving throw or take {@damage 4d6} Cold damage and become {@variantrule Halted|Starlight}. On a successful saving throw, a creature takes half as much damage and is {@variantrule Slowed|Starlight} instead."
             ],
             "entriesHigherLevel": [
                 {

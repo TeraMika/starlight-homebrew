@@ -4648,7 +4648,7 @@
             ],
             "entries": [
                 "A 20-foot radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centred on a point you choose within range undergoes a rapid chill. All creatures within the area must make a Constitution saving throw or take {@damage 4d6} Cold damage and become {@variantrule Slowed|Starlight}. On a successful saving throw, a creature takes half as much damage and is not {@variantrule Slowed|Starlight}.",
-                "At the start of your next turn, the cold intensifies, and all creatures within the area must make a Constitution saving throw or take {@damage 4d6}} Cold damage and become {@variantrule Halted|Starlight}. On a successful saving throw, a creature takes half as much damage and is {@variantrule Slowed|Starlight} instead."
+                "At the start of your next turn, the cold intensifies, and all creatures within the area must make a Constitution saving throw or take {@damage 4d6} Cold damage and become {@variantrule Halted|Starlight}. On a successful saving throw, a creature takes half as much damage and is {@variantrule Slowed|Starlight} instead."
             ],
             "entriesHigherLevel": [
                 {

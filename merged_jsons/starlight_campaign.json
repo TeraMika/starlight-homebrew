@@ -9,7 +9,7 @@
                 "authors": [
                     "ST"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -21,7 +21,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -36,13 +36,13 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.10.23.20.33",
+                "version": "2026.12.09.18.50",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             }
         ],
         "dateAdded": 0,
-        "dateLastModified": 1792787608.7289803
+        "dateLastModified": 1796842212.8207955
     },
     "feat": [
         {
@@ -975,7 +975,7 @@
             ]
         },
         {
-            "name": "Curious",
+            "name": "Curious Spellshard",
             "source": "SCE",
             "rarity": "uncommon",
             "wondrous": true,

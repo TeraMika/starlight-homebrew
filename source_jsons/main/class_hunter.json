@@ -3660,6 +3660,16 @@
             ]
         },
         {
+            "name": "Do It Yourself",
+            "source": "Starlight",
+            "featureType": [
+                "HTR"
+            ],
+            "entries": [
+                "You gain the {@feat Crafter|XPHB} feat. Additionally, when you kill a monster, you can make an additional Wisdom ({@skill Survival} or {@skill Medicine}) or Intelligence ({@skill Nature}) check to harvest {@variantrule Monster Components|Starlight}, as determined by the DM."
+            ]
+        },
+        {
             "name": "Feint",
 			"source": "Starlight",
 			"featureType": [
@@ -3668,9 +3678,6 @@
 			"entries": [
                 "You can spend a {@variantrule Bonus Action} to feint a creature within 5 feet of you. Your next attack against the target before the start of your next turn has {@variantrule Advantage}."
 			],
-            "consumes": {
-                "name": "Instinct"
-            },
             "foundryActivities": [
                 {
                     "name": "Feint",
@@ -3680,7 +3687,7 @@
 						"amount": 1
 					},
                     "description": {
-                        "chatFlavor": "Gain advantage on your next attack."
+                        "chatFlavor": "Gain Advantage on your next attack."
                     }
                 }
             ]
