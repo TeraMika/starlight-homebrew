@@ -12,7 +12,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -27,7 +27,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -42,7 +42,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -54,7 +54,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -66,7 +66,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -80,7 +80,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -93,7 +93,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew"
             },
             {
@@ -104,7 +104,7 @@
                 "authors": [
                     "ST"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -116,7 +116,7 @@
                 "authors": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             },
@@ -131,7 +131,7 @@
                 "convertedBy": [
                     "Starlight"
                 ],
-                "version": "2026.12.09.19.02",
+                "version": "2026.12.11.12.36",
                 "url": "https://github.com/TeraMika/starlight-homebrew",
                 "targetSchema": "1.0"
             }
@@ -140,7 +140,7 @@
             "HTR": "Hunter's Tricks"
         },
         "dateAdded": 0,
-        "dateLastModified": 1796842944.9033134
+        "dateLastModified": 1796992617.0597146
     },
     "class": [
         {
@@ -4862,7 +4862,7 @@
             "level": 11,
             "entries": [
                 "{@i 11th-level Pits Hunter feature}",
-                "Once per turn, when you hit your {@classFeature Quarry|Hunter|Starlight|1|Starlight} with an attack, you deal an additional Hunter's Die of damage if you or your Quarry is {@variantrule Bloodied|XPHB}. If you are both Bloodied, you can use any {@classFeature Tricks|Hunter|Starlight|2|Starlight} that activates on an attack without paying the Instinct cost, still meeting all other requirements for the Trick."
+                "Once per turn, when you hit your {@classFeature Quarry|Hunter|Starlight|1|Starlight} with an attack, you deal an additional Hunter's Die of damage if you or your Quarry is {@variantrule Bloodied|XPHB}. If you are both Bloodied, you can use any {@classFeature Tricks|Hunter|Starlight|2|Starlight} that activate on an attack without paying the Instinct cost, still meeting all other requirements for the Trick."
             ]
         },
         {
@@ -7119,7 +7119,7 @@
             ],
             "entries": [
                 "Your exposure to a range of creatures and environments has taught you how to prepare for many a situation.",
-                "When you complete a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, you can choose to become resistant to your choice of fire, cold, acid, lightning or thunder damage. This resistance lasts until you select another resistance through this feature."
+                "When you complete a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, you can choose to become {@variantrule Resistance|XPHB|Resistant} to your choice of Fire, Cold, Acid, Lightning or Thunder damage. This Resistance lasts until you select another using this feature."
             ],
             "prerequisite": [
                 {
@@ -7372,10 +7372,15 @@
                     }
                 }
             ],
-            "consumes": {
-                "name": "Instinct",
-                "amount": 1
-            }
+            "foundryActivities": [
+                {
+                    "name": "Instinctive Mark",
+                    "type": "utility",
+                    "activation": {
+                        "type": ""
+                    }
+                }
+            ]
         },
         {
             "name": "Shrug it Off Improvement",
@@ -7409,7 +7414,7 @@
                 "HTR"
             ],
             "entries": [
-                "You have resistance to poison damage and advantage on any saving throws made against the {@condition Poisoned|XPHB} condition."
+                "You have {@variantrule Resistance|XPHB} to Poison damage and {@variantrule Advantage|XPHB} on any {@variantrule Saving Throw|XPHB} made to resist the {@condition Poisoned|XPHB} condition."
             ],
             "prerequisite": [
                 {
@@ -7844,7 +7849,7 @@
                 "HTR"
             ],
             "entries": [
-                "You can spend an {@variantrule Action} to regain Instinct equal to two rolls of your Hunter's Die.",
+                "You can spend an {@variantrule Action} to regain {@classFeature Instinct|Hunter|Starlight|1|Starlight} equal to two rolls of your Hunter's Die.",
                 "You can do this once and must finish a {@variantrule Long Rest|XPHB} before you can do so again. You can also do this as part of rolling {@variantrule Initiative|XPHB} without requiring an Action."
             ],
             "prerequisite": [
@@ -7990,6 +7995,29 @@
                     "feature": [
                         "Indefatigable I"
                     ]
+                }
+            ]
+        },
+        {
+            "name": "Master of Combat",
+            "source": "Starlight",
+            "featureType": [
+                "HTR"
+            ],
+            "entries": [
+                "You gain an additional {@filter Fighting Style feat|feats|category=FS} of your choice. You can replace this Fighting Style when you complete a {@variantrule Long Rest|XPHB}, instead of replacing a {@classFeature Tricks|Hunter|Starlight|2|Starlight|Trick} with another."
+            ],
+            "prerequisite": [
+                {
+                    "level": {
+                        "level": 12,
+                        "class": {
+                            "name": "Hunter",
+                            "source": "Starlight",
+                            "visibleStats": true,
+                            "visibleList": false
+                        }
+                    }
                 }
             ]
         },
@@ -8174,7 +8202,7 @@
                 "HTR"
             ],
             "entries": [
-                "You have resistance to necrotic damage and advantage on saving throws against the {@condition Stunned|XPHB} or {@condition Incapacitated|XPHB} conditions."
+                "You have {@variantrule Resistance|XPHB} to Necrotic damage and {@variantrule Advantage|XPHB} on any {@variantrule Saving Throw|XPHB} made to resist the {@condition Stunned|XPHB} or {@condition Incapacitated|XPHB} conditions."
             ],
             "prerequisite": [
                 {
@@ -8425,7 +8453,7 @@
                 "HTR"
             ],
             "entries": [
-                "Your exposure to creatures from other planes has taught you how to resist their powers. You become {@variantrule Resistance|XPHB|resistance} to Necrotic, Radiant, and Psychic damage."
+                "Your exposure to creatures from other planes has taught you how to resist their powers. You become {@variantrule Resistance|XPHB|Resistant} to Necrotic, Radiant, and Psychic damage."
             ],
             "prerequisite": [
                 {
